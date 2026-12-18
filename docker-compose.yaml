@@ -1,9 +1,10 @@
 services:
-  weather:
+  weatherly:
+    env_file: .env
     build:
       context: .
-    image: weather
-    container_name: weather
+    image: weatherly
+    container_name: weatherly
     restart: unless-stopped
     ports:
       - "127.0.0.1:3002:80"
